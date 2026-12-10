@@ -1,0 +1,5 @@
+{
+"name=": "guess the number",
+"start_url": "./index.html",
+"display": "standalone"
+}
