@@ -1,3 +1,4 @@
+<head><link rel="manifest" href="manifest.json"></head>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <body style="text-align:center;font-family:sans-serif;padding-top:40px">
 <h2>Guess 1 to 100</h2>
@@ -8,4 +9,7 @@
 <script>
 let n = Math.floor(Math.random()*100)+1;
 function p(){ r.innerText = g.value > n ? "Too high!" : g.value < n ? "Too low!" : "You win! It was "+n; }
+  if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
 </script>
